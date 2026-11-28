@@ -2,9 +2,16 @@ module github.com/deployagram/deployagram-go-emailer-echo-gotest-proxy-demo
 
 go 1.26.0
 
-require github.com/labstack/echo/v4 v4.16.6
+require (
+	github.com/deployagram/deployagram-go/core v0.1.1
+	github.com/deployagram/deployagram-go/gotest v0.1.1
+	github.com/labstack/echo/v4 v4.16.6
+)
 
 require (
+	github.com/deployagram/deployagram-go/api v0.1.1 // indirect
+	github.com/deployagram/deployagram-go/environment v0.1.2 // indirect
+	github.com/deployagram/deployagram-go/logger-client v0.1.1 // indirect
 	github.com/labstack/gommon v0.5.0 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
